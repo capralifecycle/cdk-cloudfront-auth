@@ -55,7 +55,7 @@
     "jsonwebtoken": "9.0.3",
     "jwks-rsa": "4.1.0",
     "semantic-release": "26.0.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {},
   "peerDependencies": {
